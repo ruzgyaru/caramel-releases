@@ -12,7 +12,7 @@ function Install-Caramel {
     $ProgressPreference = 'SilentlyContinue'
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072
 
-    $repo = 'ruzgarengel/caramel-releases'
+    $repo = 'ruzgyaru/caramel-releases'
     if ($env:CARAMEL_VERSION) {
         $base = "https://github.com/$repo/releases/download/v$($env:CARAMEL_VERSION.TrimStart('v'))"
     } else {

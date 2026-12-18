@@ -10,7 +10,7 @@
 #   PREFIX=/usr/local       Linux install prefix (default: ~/.local)
 set -euo pipefail
 
-REPO="ruzgarengel/caramel-releases"
+REPO="ruzgyaru/caramel-releases"
 if [ -n "${CARAMEL_VERSION:-}" ]; then
     BASE="https://github.com/$REPO/releases/download/v${CARAMEL_VERSION#v}"
 else
